@@ -95,7 +95,11 @@
         { "@type": "Question", "name": "Can a placebo work if you know it is fake?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. In a 2010 Harvard study (Kaptchuk et al.), patients with irritable bowel syndrome who were openly told they were taking placebo pills still improved — about 60% reported adequate relief, because belief triggers the brain to release its own natural painkillers." } },
         { "@type": "Question", "name": "Has AI cracked RSA-2048 encryption?", "acceptedAnswer": { "@type": "Answer", "text": "No. A rumour spread in late November 2026 that an AI lab had broken RSA-2048, the encryption guarding banks and the internet — but no factored key, algorithm or paper was ever published. Twenty-one leading cryptographers formed the CIRG group to investigate, and Coinbase says there is no evidence of a practical threat. The real milestone so far is RSA-896, factored in September 2026 with AI help." } },
         { "@type": "Question", "name": "What was the first earthquake detector?", "acceptedAnswer": { "@type": "Answer", "text": "Zhang Heng's seismoscope, built in China in 132 AD — nearly 1,900 years before modern seismometers. It was a bronze urn with eight dragon heads holding balls; when a quake struck, a ball dropped from the dragon facing the quake's direction. It detected a quake about 700 km away. The idea still matters today: when a 7.4 quake hit Alaska on 29 Nov 2026, sirens in Washington sounded by mistake for a wave that never came." } },
-        { "@type": "Question", "name": "What does 'slopaganda' mean?", "acceptedAnswer": { "@type": "Answer", "text": "Low-quality propaganda produced using generative AI and widely distributed online, especially via social media. Oxford University Press named it Word of the Year 2026 after its use rose 1,300% in a year." } }
+        { "@type": "Question", "name": "What does 'slopaganda' mean?", "acceptedAnswer": { "@type": "Answer", "text": "Low-quality propaganda produced using generative AI and widely distributed online, especially via social media. Oxford University Press named it Word of the Year 2026 after its use rose 1,300% in a year." } },
+        { "@type": "Question", "name": "How did NORAD start tracking Santa?", "acceptedAnswer": { "@type": "Answer", "text": "By accident. In December 1955, a wrong-number phone call from children trying to reach Santa got through to CONAD, the US air-defence command, where Colonel Harry Shoup answered and put Santa on the tracking board. NORAD took over the tradition and has tracked Santa every Christmas Eve since 1958. (Sources: norad.mil, Smithsonian Air and Space.)" } },
+        { "@type": "Question", "name": "Was Jingle Bells written for Christmas?", "acceptedAnswer": { "@type": "Answer", "text": "No. It was published on 16 September 1857 as \"The One Horse Open Sleigh\" and first performed on 15 September 1857 in Boston — and it mentions Christmas nowhere. It only became a Christmas song in the 1860s–70s. (Sources: Wikipedia, NPR, History.com.)" } },
+        { "@type": "Question", "name": "Was Santa Claus a real person?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — Santa Claus grew out of St Nicholas, a real 4th-century bishop of Myra who secretly gave gold to three sisters. The Dutch figure Sinterklaas became Santa Claus, and the 1823 poem \"A Visit from St. Nicholas\" shaped the modern Santa. (Sources: Britannica, Christianity Today.)" } },
+        { "@type": "Question", "name": "What is the best-selling Christmas song of all time?", "acceptedAnswer": { "@type": "Answer", "text": "Bing Crosby's \"White Christmas\" (1942), with about 50 million copies sold — the Guinness best-selling physical single of all time. Irving Berlin wrote it in summer, it was released in July 1942 and recorded in just 18 minutes, and it spent 11 weeks at No. 1. (Sources: Guinness World Records, Mental Floss.)" } }
       ]
     }
   ]
@@ -402,8 +406,9 @@
   .drow{background:#0b1526; border:1px solid #26334d; border-radius:4px; padding:20px; display:grid; grid-template-columns:44px 1fr auto; gap:16px; align-items:center}
   @media(max-width:640px){ .drow{grid-template-columns:36px 1fr} .drow .price{grid-column:2; justify-self:start} }
   .drow .rank{font-family:"Playfair Display",serif; font-size:27px; color:#ecca7a; text-align:center}
+  .drow>*{min-width:0}
   .drow b{color:#fff8e7; font-size:16.5px; display:block}
-  .drow code{font-family:"DM Mono",monospace; font-size:13px; color:#ecca7a}
+  .drow code{font-family:"DM Mono",monospace; font-size:13px; color:#ecca7a; overflow-wrap:anywhere}
   .drow p{margin:4px 0 0; font-size:14px; color:#aeb9cf}
   .price{font-weight:900; font-size:13px; background:#04060b; border:1px solid #2b3a57; color:#7ee2a0; padding:9px 13px; border-radius:999px; white-space:nowrap}
   .price.warn{color:#ecca7a}
@@ -701,7 +706,7 @@
       <div class="sec-head reveal">
         <span class="label" data-i18n="facts_label">01 · Featured Facts</span>
         <h2 data-i18n="facts_h2">Amazing facts that will blow your mind</h2>
-        <p data-i18n="facts_p">Latest update — Monday 7 December 2026: today's 4 new facts are live at the very top of the vault.</p>
+        <p data-i18n="facts_p">Latest update — Tuesday 8 December 2026: today's 4 new Christmas facts are live at the very top of the vault.</p>
       </div>
 
       <div class="filters" role="group" aria-label="Filter facts by category">
@@ -714,6 +719,46 @@
       </div>
 
       <div class="grid" id="factGrid">
+        <article class="card feature-card bignum-card" data-cat="earth">
+          <div class="card-body">
+            <span class="tag">Christmas · New Today</span>
+            <span class="num-badge" style="position:static; align-self:flex-start">NEW · 8 DEC 2026</span>
+            <div class="huge">1955<span style="font-size:.42em"> — the wrong number that started it</span></div>
+            <h3>NORAD has tracked Santa since a wrong number in 1955</h3>
+            <p>In December 1955, children dialling a store's Santa hotline reached CONAD — America's air-defence command — because of a wrong number. Colonel Harry Shoup took the calls and put Santa on the tracking board. NORAD inherited the duty, and it has tracked Santa every Christmas Eve since 1958. Sources: norad.mil · Smithsonian Air and Space.</p>
+          </div>
+        </article>
+
+        <article class="card bignum-card" data-cat="history">
+          <div class="card-body">
+            <span class="tag">Christmas · New Today</span>
+            <span class="num-badge" style="position:static; align-self:flex-start">NEW · 8 DEC 2026</span>
+            <div class="huge">1857<span style="font-size:.42em"> — and Christmas isn't mentioned once</span></div>
+            <h3>'Jingle Bells' was never a Christmas song</h3>
+            <p>'Jingle Bells' was published on 16 September 1857 as 'The One Horse Open Sleigh' and first performed the day before, on 15 September, in Boston. The song never mentions Christmas at all — it only became a Christmas song in the 1860s–70s. Sources: Wikipedia · NPR · History.com.</p>
+          </div>
+        </article>
+
+        <article class="card bignum-card" data-cat="history">
+          <div class="card-body">
+            <span class="tag">Christmas · New Today</span>
+            <span class="num-badge" style="position:static; align-self:flex-start">NEW · 8 DEC 2026</span>
+            <div class="huge">4th<span style="font-size:.42em"> century — a real bishop named Nicholas</span></div>
+            <h3>Santa Claus was a real person</h3>
+            <p>St Nicholas was a real 4th-century bishop of Myra who secretly gave gold to three sisters. His legend travelled to Holland as Sinterklaas, crossed the Atlantic to become Santa Claus — and the famous 1823 poem 'A Visit from St. Nicholas' shaped the Santa we know today. Sources: Britannica · Christianity Today.</p>
+          </div>
+        </article>
+
+        <article class="card bignum-card" data-cat="history">
+          <div class="card-body">
+            <span class="tag">Christmas · New Today</span>
+            <span class="num-badge" style="position:static; align-self:flex-start">NEW · 8 DEC 2026</span>
+            <div class="huge">50M<span style="font-size:.42em"> copies sold — more than any single ever</span></div>
+            <h3>'White Christmas' — the best-selling single of all time</h3>
+            <p>Bing Crosby's 'White Christmas' (1942) has sold about 50 million copies — the Guinness record for the best-selling physical single of all time. Irving Berlin wrote it in summer; released in July 1942 and recorded in just 18 minutes, it held No. 1 for 11 weeks. Sources: Guinness World Records · Mental Floss.</p>
+          </div>
+        </article>
+
         <article class="card feature-card bignum-card" data-cat="history">
           <div class="card-body">
             <span class="tag">Formula 1 · New Today</span>
@@ -1671,6 +1716,22 @@
           <summary>What does 'slopaganda' mean?</summary>
           <div class="ans"><p>Low-quality propaganda produced using generative AI and widely distributed online, especially via social media. Oxford University Press named it Word of the Year 2026 after its use rose 1,300% in a year.</p></div>
         </details>
+        <details class="faq-item">
+          <summary>How did NORAD start tracking Santa?</summary>
+          <div class="ans"><p>By accident. In December 1955, a wrong-number phone call from children trying to reach Santa got through to CONAD, the US air-defence command, where Colonel Harry Shoup answered and put Santa on the tracking board. NORAD took over the tradition and has tracked Santa every Christmas Eve since 1958. (Sources: norad.mil, Smithsonian Air and Space.)</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Was Jingle Bells written for Christmas?</summary>
+          <div class="ans"><p>No. It was published on 16 September 1857 as "The One Horse Open Sleigh" and first performed on 15 September 1857 in Boston — and it mentions Christmas nowhere. It only became a Christmas song in the 1860s–70s. (Sources: Wikipedia, NPR, History.com.)</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Was Santa Claus a real person?</summary>
+          <div class="ans"><p>Yes — Santa Claus grew out of St Nicholas, a real 4th-century bishop of Myra who secretly gave gold to three sisters. The Dutch figure Sinterklaas became Santa Claus, and the 1823 poem "A Visit from St. Nicholas" shaped the modern Santa. (Sources: Britannica, Christianity Today.)</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What is the best-selling Christmas song of all time?</summary>
+          <div class="ans"><p>Bing Crosby's "White Christmas" (1942), with about 50 million copies sold — the Guinness best-selling physical single of all time. Irving Berlin wrote it in summer, it was released in July 1942 and recorded in just 18 minutes, and it spent 11 weeks at No. 1. (Sources: Guinness World Records, Mental Floss.)</p></div>
+        </details>
       </div>
     </div>
   </section>
@@ -2011,7 +2072,7 @@ en:{
  fotd_label:"Fact of the Day", fotd_note:"A different fact takes this spot every day — it changes automatically at midnight, no repeats until the whole vault has had its turn.",
  unlock_label:"The vault, unlocked", unlock_h3:"One tap. One fact you'll never forget.", unlock_p:"Every post we publish starts as a locked curiosity. Try it yourself — unlock a random fact from the vault right now.", unlock_btn:"🔓 Unlock a Random Fact",
  facts_label:"01 · Featured Facts", facts_h2:"Amazing facts that will blow your mind",
- facts_p:"Latest update — Friday 4 December 2026: today's 6 new facts are live at the very top of the vault.",
+ facts_p:"Latest update — Tuesday 8 December 2026: today's 4 new Christmas facts are live at the very top of the vault.",
  arch_label:"02 · The Full Archive", arch_h2:"50+ facts in the vault — pick a shelf", arch_p:"Every fact the vault holds, in one place. Open a category shelf — Space, Human Body, History, Animals &amp; Nature, Earth, Science &amp; Tech, Mind — search for anything, and share the facts that surprise you.",
  arch_search_ph:"Search facts — try “Moon”, “heart”, “war”…", arch_empty:"No fact matches that search — try another word, or open a different shelf.",
  cat_label:"Category Shelf", cat_reset:"View all facts →",
@@ -2048,7 +2109,7 @@ ur:{
  fotd_label:"Aaj ka Fact", fotd_note:"Har roz is jagah ek naya fact aata hai — ye aadhi raat ko khud-ba-khud badal jata hai, aur jab tak poora vault na aa jaye koi fact repeat nahi hota.",
  unlock_label:"Vault khul gaya", unlock_h3:"Ek tap. Ek fact jo kabhi nahi bhoolenge.", unlock_p:"Humari har post ek band curiosity se shuru hoti hai. Khud try karen — abhi vault se ek random fact kholen.", unlock_btn:"🔓 Ek Random Fact Kholen",
  facts_label:"01 · Khaas Facts", facts_h2:"Amazing facts jo dimagh hila den",
- facts_p:"Taza update — Friday 4 December 2026: aaj ke 6 naye facts vault ke bilkul top par live hain.",
+ facts_p:"Taza update — Tuesday 8 December 2026: aaj ke 4 naye Christmas facts vault ke bilkul top par live hain.",
  arch_label:"02 · Full Archive", arch_h2:"Vault me 50+ facts — apni shelf chunein", arch_p:"Vault ka har fact, ek hi jagah. Koi category shelf kholen — Khala, Insani Jism, Tareekh, Janwar aur Qudrat, Zameen, Science aur Tech, Dimagh — kuch bhi search karen, aur jo fact hairan kare use share karen.",
  arch_search_ph:"Facts search karen — “Moon”, “heart”, “war” try karen…", arch_empty:"Is search se koi fact match nahi hua — koi aur lafz try karen, ya doosri shelf kholen.",
  cat_label:"Category Shelf", cat_reset:"Saaray facts dekhen →",
